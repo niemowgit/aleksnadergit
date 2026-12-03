@@ -1,3 +1,5 @@
+![Schemat relacji tabel bazy danych ViralSquishy](./diagram-bazy-danych.png)
+
 # Diagram bazy danych ViralSquishy
 
 Diagram oparty na definicjach tabel i kluczy obcych z `install.sql`.
@@ -74,3 +76,4 @@ erDiagram
 - Usunięcie zamówienia usuwa jego pozycje (`order_items`) kaskadowo.
 - Usunięcie produktu ustawia `order_items.product_id` na `NULL`; nazwa i cena zapisane w pozycji zamówienia pozostają.
 - Produkt może nie mieć kategorii, zamówienie może być gościem, a pozycja zamówienia może nie wskazywać już istniejącego produktu.
+
