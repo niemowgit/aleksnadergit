@@ -35,6 +35,12 @@ Poruszaj się po arenie, strzelaj do przeciwników i kryształów oraz rozwijaj 
 
 Gra działa też na ekranach dotykowych. Rekordy są zapisywane lokalnie w przeglądarce; logowanie i ranking online zależą od dostępnego serwera gry.
 
+## Nowości w tej wersji
+
+- System kariery: po każdej zakończonej rundzie zdobywasz XP i rozwijasz poziom profilu.
+- Misja dnia zmienia tryb i cel; ukończenie daje dodatkowe 40 XP.
+- Cztery nowe kolory gracza odblokowują się na poziomach 2, 3, 4 i 6. Wybrany kolor oraz postęp zapisują się w przeglądarce.
+
 ## Zmiany w tej wersji
 
 - Stałe tempo symulacji, poprawione prędkości i kamera ograniczona granicami map.
